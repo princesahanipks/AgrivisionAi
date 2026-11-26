@@ -1,0 +1,52 @@
+{
+  "model_version": "1.0.0",
+  "algorithm": "RandomForestClassifier (n_estimators=200)",
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "dataset": {
+    "source": "Crop_recommendation.csv (Atharva Ingle / Kaggle public mirror)",
+    "total_rows": 2200,
+    "train_rows": 1760,
+    "test_rows": 440
+  },
+  "metrics": {
+    "test_accuracy": 0.9955,
+    "macro_precision": 0.9957,
+    "macro_recall": 0.9955,
+    "macro_f1": 0.9955,
+    "cv_5fold_mean_accuracy": 0.9943,
+    "cv_5fold_std": 0.0048
+  },
+  "trained_at": "2026-11-26T08:23:42.361112+00:00"
+}
